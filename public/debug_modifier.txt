@@ -1,0 +1,335 @@
+=== METHODE MODIFIER APPELEE ===
+Matricule: 20250610F
+Method: PUT
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundaryxY6A4JOeLaPNBLu2
+Has Files: Non
+Files: Array
+(
+)
+
+Request Data: Array
+(
+)
+
+✅ FIDELE TROUVE: SOM DETCHE
+📸 PHOTO ACTUELLE: /uploads/68e4016ac41c4.jpg
+📸 AUCUN NOUVEAU FICHIER
+📸 AUCUN CHEMIN IMAGE FOURNI - CONSERVATION DE L'ACTUELLE
+💾 SAUVEGARDE REUSSIE
+📸 PHOTO FINALE: /uploads/68e4016ac41c4.jpg
+=== METHODE MODIFIER APPELEE (PUT) ===
+Matricule: 20250610F
+Method: PUT
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundarymJLoGHwpurNY6aVf
+Has Files: Non
+Files: Array
+(
+)
+
+Request Data: Array
+(
+    [------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition:_form-data;_name] => "nom"
+
+SOM
+------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition: form-data; name="prenom"
+
+DETCHE JOSUA
+------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition: form-data; name="email"
+
+detchesomjo05@gmail.com
+------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition: form-data; name="telephone"
+
+0101010101
+------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition: form-data; name="adresse"
+
+redfghb
+------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition: form-data; name="groupe"
+
+Ministère des hommes
+------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition: form-data; name="statut"
+
+inactif
+------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition: form-data; name="profession"
+
+pasteur
+------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition: form-data; name="fonction"
+
+pasteur
+------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition: form-data; name="sexe"
+
+F
+------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition: form-data; name="statutmatrimonial"
+
+Célibataire
+------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition: form-data; name="nationalite"
+
+IVOIRIENNE
+------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition: form-data; name="quartier"
+
+Campus
+------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition: form-data; name="commune"
+
+KOUMASSI
+------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition: form-data; name="origine"
+
+Assemblée de Dieu
+------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition: form-data; name="remarque"
+
+RAS
+------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition: form-data; name="datenaissance"
+
+2025-10-01
+------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition: form-data; name="photo"
+
+/uploads/68e4016ac41c4.jpg
+------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition: form-data; name="image"; filename="1670683900494.jpg"
+Content-Type: image/jpeg
+
+����
+)
+
+Parsed Data: Array
+(
+    [------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition:_form-data;_name] => "nom"
+
+SOM
+------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition: form-data; name="prenom"
+
+DETCHE JOSUA
+------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition: form-data; name="email"
+
+detchesomjo05@gmail.com
+------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition: form-data; name="telephone"
+
+0101010101
+------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition: form-data; name="adresse"
+
+redfghb
+------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition: form-data; name="groupe"
+
+Ministère des hommes
+------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition: form-data; name="statut"
+
+inactif
+------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition: form-data; name="profession"
+
+pasteur
+------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition: form-data; name="fonction"
+
+pasteur
+------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition: form-data; name="sexe"
+
+F
+------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition: form-data; name="statutmatrimonial"
+
+Célibataire
+------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition: form-data; name="nationalite"
+
+IVOIRIENNE
+------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition: form-data; name="quartier"
+
+Campus
+------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition: form-data; name="commune"
+
+KOUMASSI
+------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition: form-data; name="origine"
+
+Assemblée de Dieu
+------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition: form-data; name="remarque"
+
+RAS
+------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition: form-data; name="datenaissance"
+
+2025-10-01
+------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition: form-data; name="photo"
+
+/uploads/68e4016ac41c4.jpg
+------WebKitFormBoundarymJLoGHwpurNY6aVf
+Content-Disposition: form-data; name="image"; filename="1670683900494.jpg"
+Content-Type: image/jpeg
+
+����
+)
+
+✅ FIDELE TROUVE: SOM DETCHE
+📸 AUCUN NOUVEAU FICHIER
+📸 AUCUN CHEMIN IMAGE FOURNI - CONSERVATION
+💾 SAUVEGARDE REUSSIE
+📸 PHOTO FINALE: /uploads/68e4016ac41c4.jpg
+=== METHODE MODIFIER APPELEE ===
+Matricule: 20250610F
+Method: POST
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundarykzR6MQmeO7ONhBX5
+✅ FIDELE TROUVE: SOM DETCHE
+📝 FormData reçu: Array
+(
+    [nom] => SAM
+    [prenom] => DETCHE JOSUA
+    [email] => detchesom44@gmail.com
+    [telephone] => 0101010101
+    [adresse] => Bouna 
+    [groupe] => Ministère des hommes
+    [statut] => inactif
+    [profession] => pasteur
+    [fonction] => pasteur
+    [sexe] => F
+    [statutmatrimonial] => Célibataire
+    [nationalite] => IVOIRIENNE
+    [quartier] => Campus
+    [commune] => KOUMASSI
+    [origine] => Assemblée de Dieu
+    [remarque] => RAS
+    [image] => /uploads/68e4016ac41c4.jpg
+    [datenaissance] => 2002-10-05
+)
+
+📸 AUCUN NOUVEAU FICHIER
+🖼️ IMAGE EXISTANTE GARDEE: /uploads/68e4016ac41c4.jpg
+📅 datenaissance = 2002-10-05
+💾 SAUVEGARDE REUSSIE
+📸 PHOTO FINALE: /uploads/68e4016ac41c4.jpg
+=== METHODE MODIFIER APPELEE ===
+Matricule: 20250610F
+Method: POST
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundaryfkk0GfH3B9miafvv
+✅ FIDELE TROUVE: SAM DETCHE JOSUA
+📝 Données request: Array
+(
+    [nom] => SAM
+    [prenom] => DETCHE JOSUA
+    [email] => detchesam44@gmail.com
+    [telephone] => 0101010101
+    [adresse] => Bouna 
+    [groupe] => Ministère des hommes
+    [statut] => inactif
+    [profession] => pasteur
+    [fonction] => pasteur
+    [sexe] => M
+    [statutmatrimonial] => Célibataire
+    [nationalite] => IVOIRIENNE
+    [quartier] => Campus
+    [commune] => KOUMASSI
+    [origine] => EPICI BOUNA
+    [remarque] => RAS
+    [photo] => /uploads/68e4016ac41c4.jpg
+    [datenaissance] => 2002-10-05
+)
+
+📁 Fichiers reçus: Array
+(
+    [image] => Symfony\Component\HttpFoundation\File\UploadedFile Object
+        (
+            [originalName:Symfony\Component\HttpFoundation\File\UploadedFile:private] => 1670683900494.jpg
+            [mimeType:Symfony\Component\HttpFoundation\File\UploadedFile:private] => image/jpeg
+            [error:Symfony\Component\HttpFoundation\File\UploadedFile:private] => 0
+            [originalPath:Symfony\Component\HttpFoundation\File\UploadedFile:private] => 1670683900494.jpg
+            [test:Symfony\Component\HttpFoundation\File\UploadedFile:private] => 
+            [pathName:SplFileInfo:private] => C:\xampp\tmp\php9F36.tmp
+            [fileName:SplFileInfo:private] => php9F36.tmp
+        )
+
+)
+
+📦 Contenu brut: 
+📸 Fichier uploadé: 1670683900494.jpg
+🔄 TRAITEMENT NOUVELLE IMAGE: 1670683900494.jpg
+🗑️ Ancienne image supprimée: /uploads/68e4016ac41c4.jpg
+=== METHODE MODIFIER APPELEE ===
+Matricule: 20250610F
+✅ FIDELE TROUVE: SAM DETCHE JOSUA
+📝 Données request: Array
+(
+    [nom] => SAM
+    [prenom] => DETCHE JOSUA
+    [email] => detchesam44@gmail.com
+    [telephone] => 0101010101
+    [adresse] => Bouna 
+    [groupe] => Ministère des hommes
+    [statut] => inactif
+    [profession] => pasteur
+    [fonction] => pasteur
+    [sexe] => M
+    [statutmatrimonial] => Célibataire
+    [nationalite] => IVOIRIENNE
+    [quartier] => Campus
+    [commune] => KOUMASSI
+    [origine] => EPICI BOUNA
+    [remarque] => RAS
+    [photo] => /uploads/68e4016ac41c4.jpg
+    [datenaissance] => 2002-10-05
+)
+
+📁 Fichiers reçus: Array
+(
+    [image] => Symfony\Component\HttpFoundation\File\UploadedFile Object
+        (
+            [originalName:Symfony\Component\HttpFoundation\File\UploadedFile:private] => 1670683900494.jpg
+            [mimeType:Symfony\Component\HttpFoundation\File\UploadedFile:private] => image/jpeg
+            [error:Symfony\Component\HttpFoundation\File\UploadedFile:private] => 0
+            [originalPath:Symfony\Component\HttpFoundation\File\UploadedFile:private] => 1670683900494.jpg
+            [test:Symfony\Component\HttpFoundation\File\UploadedFile:private] => 
+            [pathName:SplFileInfo:private] => C:\xampp\tmp\phpB1CE.tmp
+            [fileName:SplFileInfo:private] => phpB1CE.tmp
+        )
+
+)
+
+📸 Fichier uploadé: 1670683900494.jpg
+🔄 TRAITEMENT NOUVELLE IMAGE: 1670683900494.jpg
+✅ NOUVELLE IMAGE SAUVEGARDEE: /uploads/1670683900494_68fcd04199746.jpg
+✏️ nom = SAM
+✏️ prenom = DETCHE JOSUA
+✏️ email = detchesam44@gmail.com
+✏️ telephone = 0101010101
+✏️ adresse = Bouna 
+✏️ groupe = Ministère des hommes
+✏️ statut = inactif
+✏️ profession = pasteur
+✏️ fonction = pasteur
+✏️ sexe = M
+✏️ statutmatrimonial = Célibataire
+✏️ nationalite = IVOIRIENNE
+✏️ quartier = Campus
+✏️ commune = KOUMASSI
+✏️ origine = EPICI BOUNA
+✏️ remarque = RAS
+📅 datenaissance = 2002-10-05
+💾 SAUVEGARDE REUSSIE
+📸 PHOTO FINALE: /uploads/1670683900494_68fcd04199746.jpg
